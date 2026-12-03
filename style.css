@@ -399,6 +399,76 @@
   font-weight: 600;
 }
 
+.register-brand {
+  color: #d71920;
+  font-size: 1.7rem;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.register-page {
+  display: grid;
+  min-height: 70vh;
+  padding: 3rem 1rem;
+  place-items: center;
+  background: #f5f5f5;
+}
+
+.register-card {
+  width: min(100%, 480px);
+  padding: 2.5rem;
+  border: 1px solid #e1e1e1;
+  background: #fff;
+  box-shadow: 0 0.75rem 2rem rgba(0, 0, 0, 0.06);
+}
+
+.register-icon {
+  display: grid;
+  width: 52px;
+  height: 52px;
+  margin: 0 auto 1rem;
+  place-items: center;
+  border-radius: 50%;
+  color: #fff;
+  background: #d71920;
+  font-size: 1.4rem;
+}
+
+.register-card h1 {
+  margin-bottom: 0.5rem;
+  font-size: 2rem;
+  font-weight: 700;
+  text-align: center;
+}
+
+.register-intro {
+  margin-bottom: 1.75rem;
+  color: #626262;
+  text-align: center;
+}
+
+.register-card .form-control {
+  min-height: 46px;
+  border-radius: 0;
+  border-color: #cccccc;
+}
+
+.register-note {
+  margin: 1.5rem 0 0;
+  color: #626262;
+  text-align: center;
+}
+
+.register-note a {
+  color: #c4161c;
+  font-weight: 600;
+}
+
+.register-status {
+  color: #555;
+  font-size: 0.9rem;
+}
+
 
 
 @media (max-width: 576px) {
@@ -418,6 +488,14 @@
 
   .contact-form {
     padding: 1.25rem;
+  }
+
+  .register-card {
+    padding: 1.5rem;
+  }
+
+  .register-card h1 {
+    font-size: 1.7rem;
   }
 
   .section-heading h2,
